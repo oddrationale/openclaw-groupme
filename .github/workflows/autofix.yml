@@ -26,5 +26,10 @@ jobs:
       - name: Apply safe fixes
         run: npm run lint:fix || true
 
+      # Dependabot bumps the openclaw devDependency but not the build version that
+      # the package contract requires to match it.
+      - name: Sync openclaw build version
+        run: npm run openclaw-version:sync
+
       - name: Upload fixes
         uses: autofix-ci/action@c5b2d67aa2274e7b5a18224e8171550871fc7e4a # v1.3.4

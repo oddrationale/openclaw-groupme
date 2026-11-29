@@ -12,10 +12,11 @@ The plugin is published to npm and ClawHub as `openclaw-groupme` and loaded by t
 
 ```bash
 npm test                                   # Unit tests (vitest)
-npm run check                              # lint + format check + typecheck + unit + integration + build + manifest check + knip
+npm run check                              # lint + format check + typecheck + unit + integration + build + manifest check + openclaw version check + knip
 npm run test:e2e                           # Real OpenClaw gateway e2e (stub model, fake GroupMe API)
 npm run typecheck                          # Type-check with tsc --noEmit
 npm run manifest:sync                      # Regenerate openclaw.plugin.json channelConfigs from the zod schema
+npm run openclaw-version:sync              # Set package.json openclaw.build.openclawVersion to the openclaw devDependency (autofix does this on PRs)
 npx vitest run tests/unit/parse.test.ts    # Run a single test file
 npx vitest run -t "accepts active"         # Run tests matching a name pattern
 ```
