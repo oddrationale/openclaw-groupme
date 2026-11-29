@@ -46,6 +46,7 @@ npm run test:coverage
 npm run test:e2e
 npm run test:live
 npm run manifest:sync
+npm run openclaw-version:sync
 npm run test:watch
 npm run build
 npx vitest run tests/unit/parse.test.ts
