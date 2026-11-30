@@ -93,7 +93,7 @@
       "pluginApi": ">=2026.9.7"
     },
     "build": {
-      "openclawVersion": "2026.11.6"
+      "openclawVersion": "2026.11.10"
     },
     "channel": {
       "id": "groupme",
